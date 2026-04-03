@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src = "forms2.js"></script>
+    <title>Forms 2 </title>
+</head>
+<body>
+    <h1> forms with req and new types</h1>
+
+     <form id = "registration" onsubmit="return false">
+        Event Name:<input type = "text" d = "eventName" required minlength="5" maxlength="20"/>
+        Email: <input type ="email" id = "email"/>
+        Event Date: <input type = "date" id = "EDate"/>
+
+
+        <button type = "submit" id = "submitBTN" onclick = "validate()">Register Event</button>
+     </form>
+<h1>PATTERNS</h1>
+
+<form id = "patterns" onsubmit = "return false">
+
+    Username length 4-8 all lc: <input type = "text" id = "username" pattern = [a-z]{4,8} required title = "4-8 chars, all lower case"/> 
+    Class Code (3 caps, 3 numbers):<input type = "text" id =  "classCode" pattern =  [A-Z]{3}[0-9]{3} required title = "3 caps, 3 nums example CSC102"/>
+    Website: <input type = "url" id = "website" pattern = "https?://.+" title = "not a valid url"/>
+    Num of Participants: <input type = "number" id = "participants" />
+    <button type = "submit" id = "submitBTN2" onclick = "checkPattern()">Patterns Submit</button>
+</form>
+
+<p id = "status2">participant check status goes here</p>
+</body>
+</html>
